@@ -1,96 +1,53 @@
-<h1 align="center">Haikal Thoriq Athaya</h1>
+# Haikal Thoriq Athaya
 
-<p align="center"><strong>AI engineering · Backend systems · Data applications</strong></p>
+**Applied AI & Backend Engineering · Information Retrieval · Evaluation & Developer Tooling**
 
-<p align="center">I build retrieval systems for statistical documents, machine-learning applications, and backend tools for services I run myself. My recent work spans PDF processing, model evaluation, web apps, and self-hosted infrastructure.</p>
+Informatics Engineering graduate from Universitas Brawijaya (2026), based in Bekasi, Indonesia. I build and evaluate retrieval systems over Indonesian official statistics, full-stack data applications, and self-hosted backend tools—focusing on source grounding, controlled benchmarking, and clear operational boundaries.
 
-<p align="center">
-  <a href="https://github.com/haikalthrq?tab=repositories"><img alt="GitHub repositories" src="https://img.shields.io/badge/Repositories-1F6FEB?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://website-podes-batu-2024.vercel.app"><img alt="PODES Batu live demo" src="https://img.shields.io/badge/PODES_live_demo-238636?style=for-the-badge&logo=vercel&logoColor=white"></a>
-  <a href="mailto:haikalthrq@gmail.com"><img alt="Email Haikal" src="https://img.shields.io/badge/Email-30363D?style=for-the-badge&logo=gmail&logoColor=white"></a>
-</p>
+[RINGKAS (Live)](https://ringkasdata.com) · [PODES Batu (Live)](https://podesbatu.haikalathaya.cv) · [LinkedIn](https://www.linkedin.com/in/haikalthrq/) · [Email](mailto:haikalthrq@gmail.com)
 
 ---
 
-## Selected work
+## Live Products
 
-### AI and data
+| Product | Description | Links |
+| :--- | :--- | :--- |
+| **RINGKAS** | Bilingual citation-first RAG platform over the national BPS Web API and 99 verified BPS DKI Jakarta PDF publications, with explicit refusal and controlled retrieval/parsing benchmarks *(private codebase)*. | [Live](https://ringkasdata.com) · [Showcase](https://github.com/haikalthrq/ringkas-showcase) |
+| **PODES Batu 2024** | Interactive village-statistics and geospatial IKG analytics portal across 24 villages/urban wards and 36 indicators in Batu, Indonesia, separating true zeros from missing data. | [Live](https://podesbatu.haikalathaya.cv) · [Code](https://github.com/haikalthrq/Website-PODES-Batu-2024) |
+| **Pita** | Zero-dependency Node.js + FFmpeg audio transcription app powered by Whisper Large V3 Turbo (chunked uploads up to 200 MiB, ephemeral cleanup, mocked unit tests) *(private codebase, login-protected)*. | [Live](https://pita.haikalathaya.cv) · [Showcase](https://github.com/haikalthrq/pita-showcase) |
+| **Kanvas** | Zero-dependency FLUX.2 multi-turn image studio and API gateway with Vision LLM AI Director and 3-account Cloudflare failover *(private codebase, login-protected)*. | [Live](https://kanvas.haikalathaya.cv) · [Showcase](https://github.com/haikalthrq/kanvas-showcase) |
 
-- **RINGKAS 2.0** *(private, in development)*. A bilingual system for answering questions from official Statistics Indonesia (BPS) publications. The work covers PDF ingestion, source citations, retrieval, and evaluation. The related **RINGKAS Benchmarks** compare parsing and chunking methods under controlled tests.
-- **[RAG Thesis](https://github.com/haikalthrq/RAG-Thesis)**. Compared three chunking methods for retrieving evidence from BPS documents, using Qwen3 embeddings, ChromaDB, and a 30-question evaluation set.
-- **[CoReer](https://github.com/haikalthrq/CoReer)**. A CV analysis and job-matching web app with NLP, similarity matching, and a neural-network component. Built with Python, Flask, Node.js, and TensorFlow.
-- **[PODES Batu 2024](https://github.com/haikalthrq/Website-PODES-Batu-2024)**. An interactive dashboard for village statistics, including maps, charts, and indicator filters. Built with React and Express. [Open the live dashboard](https://website-podes-batu-2024.vercel.app).
-- **[TripAdvisor Sentiment Analysis](https://github.com/haikalthrq/tripadvisor-sentiment-cicd-dagshub-testing)**. A team MLOps project using TF-IDF and logistic regression for hotel-review classification, with Gradio, Docker, and CI/CD.
+## Selected Public Work
 
-### Backend and infrastructure
+- **[RAG-Thesis](https://github.com/haikalthrq/RAG-Thesis)** — Controlled evaluation of three chunking strategies (`element_based`, `maxmin_semantic`, `recursive`) on Indonesian BPS statistical PDFs using Qwen3 embeddings, ChromaDB, 30 QA pairs, and 416 chunk relevance annotations. · [Evaluation results](https://github.com/haikalthrq/RAG-Thesis/tree/main/results/final/analysis10) · [Audit notes](https://github.com/haikalthrq/RAG-Thesis/blob/main/results/final/analysis10/top1_10_audit_notes.md)
+- **[OpenBill](https://github.com/haikalthrq/OpenBill)** — Zero-dependency PC/VPS monitoring dashboard for AI coding agents tracking token deltas, cache efficiency, plan quotas, and estimated spend with SQLite persistence and unit-tested parsers/auth.
+- **[Monke-Bot](https://github.com/haikalthrq/Monke-Bot)** — Privilege-separated Discord control bot for self-hosted Valheim servers using allowlisted `systemd` operations, automated backups, health checks, and CI-verified tests.
+- **[TRIAD-Orchestration](https://github.com/haikalthrq/TRIAD-Orchestration)** — Model-agnostic Tri-Agent orchestration framework separating orchestrator, builder, and isolated independent reviewer workflows with automated diff guards and CI testing.
 
-- **[Monke-Bot](https://github.com/haikalthrq/Monke-Bot)**. A Discord control bot for self-hosted Valheim servers. It provides server status, health checks, and backups through restricted commands instead of giving Discord users shell access.
-- **[System Monitoring Dashboard](https://github.com/haikalthrq/System-Monitoring-Dashboard)**. Live CPU, memory, disk, network, process, and Docker monitoring on Windows and Linux, using Python's standard library and Server-Sent Events.
-- **[VPS-Agent](https://github.com/haikalthrq/VPS-Agent)**. Deployment scripts and configuration for running a Hermes agent on a Linux VPS with systemd, Discord access controls, and verification checks.
-- **[Workload Monitoring](https://github.com/haikalthrq/workload-monitoring-converted)**. A full-stack conversion to React, Express, and MongoDB, including dashboards, authentication, and role-specific views.
+## How I Verify
 
-### Game systems and developer tooling
+- **Ground truth before claims:** Build labeled evaluation sets, preserve ambiguous/excluded cases, and audit missing-label sensitivity before comparing retrieval methods.
+- **Primary-source grounding & refusal:** Verify statistical figures against official BPS tables/pages and explicitly test abstention when supporting evidence is unavailable.
+- **Data semantics & mocked regression tests:** Separate missing values (`N/A`) from real zeros, and verify streaming parsers, failover pools, and auth boundaries with zero-quota mocked test suites.
+- **Operational isolation:** Restrict privileged host actions behind allowlisted helpers rather than exposing broad shell or unauthenticated admin surfaces.
 
-- **Project Antares** *(private, planning and validation)*. Systems design for a Roblox game, including session management, shared state, and staged testing before gameplay implementation.
-- **[Valheim Narrator](https://github.com/haikalthrq/Valheim-Narrator)**. A prototype for server-side game-event telemetry, with a BepInEx plugin foundation, a Python event-ingestion service, and SQLite persistence.
-- **[Roblox AI Skills: Codex adapter](https://github.com/haikalthrq/roblox-ai-skills)** *(fork of [SyphoDev's project](https://github.com/SyphoDev-yt/roblox-ai-skills))*. Adds a Codex installation and integration path to the original Claude Code Roblox skills.
-- **[Portable AI Skills](https://github.com/haikalthrq/ai-skill-portable)**. Scripts and documentation for backing up and restoring coding-agent skills and integrations across Codex, OpenCode, and Antigravity.
+## Publication
+
+- Co-author, *"Comparative Analysis of Machine Learning Algorithms for Optimal Decision-Making in Data-Driven Applications,"* **Journal of Information Technology and Computer Science (JITeCS)**, Universitas Brawijaya, 2025. · [DOI `10.25126/jitecs.2025101921`](https://doi.org/10.25126/jitecs.2025101921) · [GARUDA Profile](https://garuda.kemdiktisaintek.go.id/author/view/11132105)
+
+## Core Stack
+
+Python · TypeScript · JavaScript · SQL · FastAPI · React · Node.js · Qdrant · ChromaDB · PostgreSQL · SQLite · Docker · Linux (`systemd`) · GitHub Actions
+
+---
 
 <details>
-<summary><strong>More repositories</strong></summary>
+<summary><strong>Other public work & tooling</strong></summary>
 
-#### Machine learning and analysis
-
-- [MNIST & CIFAR-10 Image Classifier](https://github.com/haikalthrq/MNIST-CIFAR10-Image-Classifier) · PyTorch CNN experiments
-- [Bike Sharing Analysis](https://github.com/haikalthrq/Bike-Sharing-Analysis) · exploratory analysis and Streamlit dashboard
-- [PODES Batu: Streamlit Dashboard](https://github.com/haikalthrq/Dashboard-PODES-Batu-2024) · Python, Pandas, Plotly
-- [MLOps CI/CD Practice](https://github.com/haikalthrq/mlops-ci-cd-practice) · GitHub Actions and Hugging Face Spaces
-- [House Price Prediction](https://github.com/haikalthrq/house-price-prediction)
-
-#### Apps and experiments
-
-- [Cookie Tap Remaster](https://github.com/haikalthrq/Cookie-Tap-Remaster) · adapted from [risal098/cookie-tap](https://github.com/risal098/cookie-tap)
-- [Minecraft Host](https://github.com/haikalthrq/Minecraft-Host)
-- [revoU](https://github.com/haikalthrq/revoU)
-- [web-test](https://github.com/haikalthrq/web-test)
-
+- [System-Monitoring-Dashboard](https://github.com/haikalthrq/System-Monitoring-Dashboard) — Cross-platform Linux/Windows host & Docker metrics over Server-Sent Events (Python stdlib).
+- [ai-skillpack-portable](https://github.com/haikalthrq/ai-skillpack-portable) — Backup and restore tooling for coding-agent skills, hooks, and MCP configurations.
+- [VPS-Agent](https://github.com/haikalthrq/VPS-Agent) — Self-hosted Linux VPS agent deployment scripts with `systemd` and Discord access controls.
+- [Valheim-Narrator](https://github.com/haikalthrq/Valheim-Narrator) — Prototype server-side game-event telemetry pipeline (C# BepInEx + Python + SQLite).
+- [roblox-ai-skills](https://github.com/haikalthrq/roblox-ai-skills) — Fork adding Codex & Antigravity adapter paths to upstream Roblox AI skills.
 
 </details>
-
-## Tools I use
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-**ML, backend and storage**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-30363D?style=for-the-badge&logo=flask&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logoColor=white)
-
-**Web and infrastructure**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-30363D?style=for-the-badge&logo=linux&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-## GitHub activity
-
-![GitHub activity summary](https://github-stats-extended.vercel.app/api?username=haikalthrq&show_icons=true&theme=github_dark&hide_border=true&exclude_repo=house-price-prediction,revoU,web-test,pytorch-tutorial,MNIST-CIFAR10-Image-Classifier,web-testing,Predict-Failures-Project,Bike-Sharing-Analysis)
-
-![Repository languages](https://github-stats-extended.vercel.app/api/top-langs/?username=haikalthrq&layout=compact&theme=github_dark&hide_border=true&exclude_repo=house-price-prediction,revoU,web-test,pytorch-tutorial,MNIST-CIFAR10-Image-Classifier,web-testing,Predict-Failures-Project,Bike-Sharing-Analysis)
-
-<sub>Language percentages exclude repositories created before 30 April 2025 (18-month age cutoff as of 31 October 2026). On the GitHub Stats card, the exclusion only applies to stars. Other metrics still use account-wide data, so the rank mixes filtered stars with unfiltered activity rather than measuring only newer repositories. The cutoff list is static and needs updating as repositories age. [How the cards work](https://github-readme-stats-vercel.zcy.dev/frontend/docs/cards/stats/).</sub>
-
----
-
-[Browse all public repositories](https://github.com/haikalthrq?tab=repositories)
