@@ -46,7 +46,7 @@ Informatics Engineering graduate from Universitas Brawijaya (2026), based in Bek
 
 Every number in an answer is bound to a table cell, a quoted passage, or a BPS Web API value. When the evidence is not there, the system refuses instead of estimating.
 
-- 99 BPS DKI Jakarta publications indexed, plus national BPS Web API
+- 109 BPS publications indexed (99 DKI Jakarta + 10 Malang), plus national BPS Web API
 - Answer status labels: answered, partly answered, not found
 - Source panel with PDF page preview and verified table facts
 - Controlled benchmarks for parsing, chunking, and embedding selection
